@@ -3,6 +3,8 @@ import time
 import csv
 from datetime import datetime
 
+import utils.transport
+import utils.session
 # === CONFIG ===
 
 SERIAL_PORT = 'COM5'  # Change to your port
